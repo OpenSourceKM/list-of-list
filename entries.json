@@ -1,0 +1,2828 @@
+{
+  "schema_version": "1.0",
+  "title": "OSKM 精选资源列表",
+  "description": "经核验的开源与开放 AI 资源索引，与 glossary 术语表及 oskm 本体共享稳定 ID。",
+  "license": "CC-BY-SA-4.0",
+  "source_of_truth": "data/entries.csv",
+  "verified_on": "2026-12-29",
+  "categories": [
+    {
+      "id": "guides",
+      "zh": "开源指南与课程",
+      "description": "面向个人、企业与教育科研的入门指南、治理手册与课程体系",
+      "count": 8
+    },
+    {
+      "id": "programs",
+      "zh": "开源赛事与导师项目",
+      "description": "可报名的开源实习、导师计划与年度贡献活动",
+      "count": 6
+    },
+    {
+      "id": "organizations",
+      "zh": "三方开源组织",
+      "description": "具公共治理或标准职能的国际与国内开源基金会、联盟",
+      "count": 32
+    },
+    {
+      "id": "licenses",
+      "zh": "开源许可证与选择器",
+      "description": "主流 OSI 认证许可、内容许可与权威清单工具",
+      "count": 10
+    },
+    {
+      "id": "books",
+      "zh": "开源图书",
+      "description": "经核验出版信息的开源历史、治理、社区与商业著作",
+      "count": 14
+    },
+    {
+      "id": "media",
+      "zh": "开源主题影视与视听节目",
+      "description": "记录开源运动与计算历史的纪录片",
+      "count": 3
+    },
+    {
+      "id": "culture",
+      "zh": "开源文化、科普与艺术项目",
+      "description": "人物档案、科普资料与开源艺术项目",
+      "count": 4
+    },
+    {
+      "id": "open-ai",
+      "zh": "开放模型与数据集（按 OSAID 分层）",
+      "description": "按 OSI OSAID 1.0 开放程度分层的模型、数据集与元数据规范",
+      "count": 14
+    },
+    {
+      "id": "ai-licenses",
+      "zh": "模型与数据许可证对照",
+      "description": "区分开源许可、开放权重与用途限制条款的对照资源",
+      "count": 7
+    },
+    {
+      "id": "ai-governance",
+      "zh": "AI 治理与合规框架",
+      "description": "国际与国内监管框架、OSPO 治理蓝图与供应链安全指引",
+      "count": 9
+    },
+    {
+      "id": "ospo-tools",
+      "zh": "OSPO 自动化工具与 Agent 实践",
+      "description": "SBOM、许可证扫描、依赖更新与 Agent 访问规范工具",
+      "count": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "guide-opensource-guide",
+      "category": "guides",
+      "zh": "GitHub 开源指南",
+      "en": "Open Source Guides",
+      "type": "guide",
+      "url": "https://opensource.guide/",
+      "extra_urls": [
+        {
+          "label": "官方中文版",
+          "url": "https://opensource.guide/zh-hans/"
+        },
+        {
+          "label": "开源之道译本",
+          "url": "https://opensourceway.community/open-source-guide/"
+        }
+      ],
+      "audience": [
+        "个人",
+        "企业",
+        "教育科研"
+      ],
+      "openness": "公开网页（CC BY 4.0）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向贡献者、维护者与企业决策者的入门指南，是 OSKM 角色用例框架的基础参考。",
+      "related": [
+        "open-source",
+        "open-source-community",
+        "oskm",
+        "understand"
+      ]
+    },
+    {
+      "id": "guide-lf-guides",
+      "category": "guides",
+      "zh": "Linux 基金会开源指南",
+      "en": "Linux Foundation Open Source Guides",
+      "type": "guide",
+      "url": "https://www.linuxfoundation.org/resources/open-source-guides",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "公开网页",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向组织与项目的治理、合规与入门材料集合，适合 OSPO 建立基线。",
+      "related": [
+        "foundation",
+        "open-source-governance",
+        "understand.org-management"
+      ]
+    },
+    {
+      "id": "guide-google-style",
+      "category": "guides",
+      "zh": "Google 开源项目风格指南（中文版）",
+      "en": "Google Style Guides",
+      "type": "guide",
+      "url": "https://zh-google-styleguide.readthedocs.io/en/latest/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "社区译本",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "代码风格与工程规范参考，帮助新人建立协作时的格式共识。",
+      "related": [
+        "code-review",
+        "readme"
+      ]
+    },
+    {
+      "id": "guide-todo-guides",
+      "category": "guides",
+      "zh": "TODO Group 指南",
+      "en": "TODO Group Guides",
+      "type": "guide",
+      "url": "https://todogroup.org/guides/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "公开网页",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "OSPO 建设与开源项目治理的实操手册集合，含政策、社区与度量指南。",
+      "related": [
+        "ospo",
+        "open-source-policy",
+        "roles.enterprise.ospo"
+      ]
+    },
+    {
+      "id": "guide-oschina",
+      "category": "guides",
+      "zh": "Gitee 开源指北",
+      "en": "开源指北",
+      "type": "guide",
+      "url": "https://gitee.com/oschina/opensource-guide",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "公开仓库",
+      "activity": "dormant",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "中文开源入门与项目托管实践资料；原 Pages 地址已失效，现指向 Gitee 仓库。",
+      "related": [
+        "open-source"
+      ]
+    },
+    {
+      "id": "guide-kaiyuanshe-book",
+      "category": "guides",
+      "zh": "开源社开源培训课程",
+      "en": "开源培训课程",
+      "type": "course",
+      "url": "https://kaiyuanshe.github.io/oss-book/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "开放教材",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "中文开源知识体系课程材料，适合教学与自学。",
+      "related": [
+        "participate.oskm",
+        "roles.education"
+      ]
+    },
+    {
+      "id": "guide-kaiyuanshe-undergrad",
+      "category": "guides",
+      "zh": "面向大学生的开源教程",
+      "en": "open_source_trainning_undergraduate",
+      "type": "course",
+      "url": "https://github.com/kaiyuanshe/open_source_trainning_undergraduate",
+      "extra_urls": [],
+      "audience": [
+        "教育科研",
+        "个人"
+      ],
+      "openness": "开源仓库",
+      "activity": "dormant",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向高校的开源入门课程仓库（目录名保留原始拼写），建议结合最新工具链使用。",
+      "related": [
+        "roles.education"
+      ]
+    },
+    {
+      "id": "guide-openatom-course",
+      "category": "guides",
+      "zh": "开放原子校源行课程体系",
+      "en": "开放原子校源行课程体系",
+      "type": "course",
+      "url": "https://gitee.com/openatom-university/osstheory-fundamental/tree/master/%E5%BC%80%E6%94%BE%E5%8E%9F%E5%AD%90%E6%A0%A1%E6%BA%90%E8%A1%8C%E8%AF%BE%E7%A8%8B%E4%BD%93%E7%B3%BB",
+      "extra_urls": [],
+      "audience": [
+        "教育科研",
+        "个人"
+      ],
+      "openness": "公开课程资料",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "覆盖源文化、源规律、源战略、源技能、源教育的中文开源课程体系。",
+      "related": [
+        "roles.education"
+      ]
+    },
+    {
+      "id": "program-gsoc",
+      "category": "programs",
+      "zh": "Google 编程之夏",
+      "en": "Google Summer of Code (GSoC)",
+      "type": "program",
+      "url": "https://summerofcode.withgoogle.com/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研",
+        "基金会"
+      ],
+      "openness": "带薪导师计划",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "最知名的开源导师项目，连接学生与开源组织完成夏季开发。",
+      "related": [
+        "mentorship-program",
+        "mentor",
+        "mentee"
+      ]
+    },
+    {
+      "id": "program-hacktoberfest",
+      "category": "programs",
+      "zh": "Hacktoberfest 十月黑客节",
+      "en": "Hacktoberfest",
+      "type": "program",
+      "url": "https://hacktoberfest.com/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "年度贡献活动",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "每年十月鼓励首次贡献者提交开源 PR 的全球活动，适合入门。",
+      "related": [
+        "hackathon",
+        "contribution"
+      ]
+    },
+    {
+      "id": "program-lfn-mentorship",
+      "category": "programs",
+      "zh": "LFN 导师计划",
+      "en": "LFN Mentorship Program",
+      "type": "program",
+      "url": "https://wiki.lfnetworking.org/display/LN/LFN+Mentorship+Program",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "基金会"
+      ],
+      "openness": "导师计划",
+      "activity": "dormant",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Linux 基金会网络领域的开源导师项目，页面更新较少，参与前需核对当期开放情况。",
+      "related": [
+        "mentorship-program"
+      ]
+    },
+    {
+      "id": "program-mlh-fellowship",
+      "category": "programs",
+      "zh": "MLH Fellowship",
+      "en": "Major League Hacking Fellowship",
+      "type": "program",
+      "url": "https://fellowship.mlh.io/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "远程带薪计划",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "12 周远程带薪开源软件工程实践计划，面向学生与转行者。",
+      "related": [
+        "mentorship-program"
+      ]
+    },
+    {
+      "id": "program-outreachy",
+      "category": "programs",
+      "zh": "Outreachy",
+      "en": "Outreachy",
+      "type": "program",
+      "url": "https://www.outreachy.org/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "远程带薪实习",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向代表性不足群体的 3 个月带薪开源与开放科学实习计划。",
+      "related": [
+        "mentorship-program"
+      ]
+    },
+    {
+      "id": "program-ospp-list",
+      "category": "programs",
+      "zh": "开源导师项目索引",
+      "en": "Open Source Programs (SOP/WoC)",
+      "type": "index",
+      "url": "https://github.com/tapaswenipathak/Open-Source-Programs",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "开源索引",
+      "activity": "dormant",
+      "verified": "2026-12-29",
+      "status": "review",
+      "summary": "汇总 Summer/Winter of Code 等项目的社区索引；维护频率较低，当期信息以各项目官网为准。",
+      "related": [
+        "mentorship-program"
+      ]
+    },
+    {
+      "id": "org-fsf",
+      "category": "organizations",
+      "zh": "自由软件基金会",
+      "en": "Free Software Foundation (FSF)",
+      "type": "organization",
+      "url": "https://www.fsf.org/about/",
+      "extra_urls": [
+        {
+          "label": "GNU 项目",
+          "url": "https://www.gnu.org/"
+        }
+      ],
+      "audience": [
+        "基金会",
+        "个人"
+      ],
+      "openness": "非营利组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "1985 年成立，自由软件运动与 GNU 项目的发起组织，提出自由软件四项自由。",
+      "related": [
+        "fsf",
+        "free-software",
+        "gnu"
+      ]
+    },
+    {
+      "id": "org-opengroup",
+      "category": "organizations",
+      "zh": "The Open Group",
+      "en": "The Open Group",
+      "type": "organization",
+      "url": "https://www.opengroup.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商"
+      ],
+      "openness": "行业联盟",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "1988 年由 Open Software Foundation 演进而来，维护 UNIX 等开放标准与认证。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-osi",
+      "category": "organizations",
+      "zh": "开放源代码促进会",
+      "en": "Open Source Initiative (OSI)",
+      "type": "organization",
+      "url": "https://opensource.org/about",
+      "extra_urls": [
+        {
+          "label": "开源定义 OSD",
+          "url": "https://opensource.org/osd"
+        },
+        {
+          "label": "开源 AI 定义 OSAID 1.0",
+          "url": "https://opensource.org/ai/open-source-ai-definition"
+        }
+      ],
+      "audience": [
+        "基金会",
+        "企业",
+        "政府",
+        "模型发布者"
+      ],
+      "openness": "标准制定组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "《开源定义》与《开源 AI 定义 1.0》的发布维护机构，是判定「什么算开源」的权威出处。",
+      "related": [
+        "osd",
+        "osaid",
+        "open-source"
+      ]
+    },
+    {
+      "id": "org-apache",
+      "category": "organizations",
+      "zh": "Apache 软件基金会",
+      "en": "Apache Software Foundation (ASF)",
+      "type": "organization",
+      "url": "https://www.apache.org/foundation/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "企业",
+        "个人"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "1999 年成立，以社区治理（The Apache Way）与 Apache-2.0 许可著称。",
+      "related": [
+        "foundation",
+        "community-governance"
+      ]
+    },
+    {
+      "id": "org-linux-foundation",
+      "category": "organizations",
+      "zh": "Linux 基金会",
+      "en": "Linux Foundation",
+      "type": "organization",
+      "url": "https://www.linuxfoundation.org/about",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "非营利联盟",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2000 年成立，托管大量基础设施与新兴技术协作项目，下设 CNCF、OpenSSF 等子基金会。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-cncf",
+      "category": "organizations",
+      "zh": "云原生计算基金会",
+      "en": "Cloud Native Computing Foundation (CNCF)",
+      "type": "organization",
+      "url": "https://www.cncf.io/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2015 年成立，托管 Kubernetes 等云原生生态项目。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-hyperledger",
+      "category": "organizations",
+      "zh": "超级账本",
+      "en": "Hyperledger",
+      "type": "organization",
+      "url": "https://www.hyperledger.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Linux 基金会旗下企业级区块链与分布式账本协作项目。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-todo",
+      "category": "organizations",
+      "zh": "TODO Group",
+      "en": "TODO Group",
+      "type": "organization",
+      "url": "https://todogroup.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "LF 专项社区",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "由 OSPO 实践者组成的社区，产出 OSPO 治理指南与度量材料。",
+      "related": [
+        "ospo",
+        "open-source-governance"
+      ]
+    },
+    {
+      "id": "org-openssf",
+      "category": "organizations",
+      "zh": "开源安全基金会",
+      "en": "Open Source Security Foundation (OpenSSF)",
+      "type": "organization",
+      "url": "https://openssf.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2020 年成立，聚焦开源供应链安全、Scorecard、SLSA 等工具与规范。",
+      "related": [
+        "software-supply-chain",
+        "sbom"
+      ]
+    },
+    {
+      "id": "org-tars",
+      "category": "organizations",
+      "zh": "TARS 基金会",
+      "en": "TARS Foundation",
+      "type": "organization",
+      "url": "https://www.tarscloud.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2020 年成立，面向微服务与云原生服务框架的开源基金会。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-finos",
+      "category": "organizations",
+      "zh": "FINOS 金融科技开源基金会",
+      "en": "Fintech Open Source Foundation",
+      "type": "organization",
+      "url": "https://www.finos.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向金融行业的开源协作基金会，提供金融合规与治理框架。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-openjs",
+      "category": "organizations",
+      "zh": "OpenJS 基金会",
+      "en": "OpenJS Foundation",
+      "type": "organization",
+      "url": "https://openjsf.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "个人"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2019 年成立，托管 Node.js、jQuery 等 JavaScript 生态项目。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-gnome",
+      "category": "organizations",
+      "zh": "GNOME 基金会",
+      "en": "GNOME Foundation",
+      "type": "organization",
+      "url": "https://foundation.gnome.org/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2000 年成立，支持 GNOME 桌面与自由软件开发；已替换失效的旧地址。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-mozilla",
+      "category": "organizations",
+      "zh": "Mozilla 基金会",
+      "en": "Mozilla Foundation",
+      "type": "organization",
+      "url": "https://www.mozilla.org/about/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2003 年成立，推动开放网络与 Mozilla 项目的公共使命。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-eclipse",
+      "category": "organizations",
+      "zh": "Eclipse 基金会",
+      "en": "Eclipse Foundation",
+      "type": "organization",
+      "url": "https://www.eclipse.org/org/foundation/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2004 年成立，以规范化治理与 Eclipse 许可证体系支持开放协作。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-blender",
+      "category": "organizations",
+      "zh": "Blender 基金会",
+      "en": "Blender Foundation",
+      "type": "organization",
+      "url": "https://www.blender.org/foundation/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "基金会",
+        "媒体社区"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2006 年成立，维护开放三维创作套件 Blender 与开源电影项目。",
+      "related": [
+        "culture.art"
+      ]
+    },
+    {
+      "id": "org-dotnet",
+      "category": "organizations",
+      "zh": ".NET 基金会",
+      "en": ".NET Foundation",
+      "type": "organization",
+      "url": "https://www.dotnetfoundation.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "个人",
+        "基金会"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2014 年成立，支持 .NET 开源生态与社区治理。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-riscv",
+      "category": "organizations",
+      "zh": "RISC-V 基金会",
+      "en": "RISC-V International",
+      "type": "organization",
+      "url": "https://riscv.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "标准组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2015 年成立，维护开放指令集架构 RISC-V 规范。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-aswf",
+      "category": "organizations",
+      "zh": "学院软件基金会",
+      "en": "Academy Software Foundation (ASWF)",
+      "type": "organization",
+      "url": "https://www.aswf.io/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "媒体社区"
+      ],
+      "openness": "LF 子基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2018 年成立，服务影视与视觉效果行业的开源软件协作。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-openatom",
+      "category": "organizations",
+      "zh": "开放原子开源基金会",
+      "en": "OpenAtom Foundation",
+      "type": "organization",
+      "url": "https://www.openatom.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "政府",
+        "个人"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2020 年成立，国内开源基金会，托管 OpenHarmony、openEuler 等项目并推动开源教育。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-rust",
+      "category": "organizations",
+      "zh": "Rust 基金会",
+      "en": "Rust Foundation",
+      "type": "organization",
+      "url": "https://www.rustfoundation.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "个人"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2021 年成立，维护 Rust 语言生态、商标与基础设施。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-openinfra",
+      "category": "organizations",
+      "zh": "开源基础设施基金会",
+      "en": "OpenInfra Foundation",
+      "type": "organization",
+      "url": "https://www.openinfra.dev/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "由 OpenStack 基金会演进而来，维护 OpenStack 与开源基础设施生态。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-psf",
+      "category": "organizations",
+      "zh": "Python 软件基金会",
+      "en": "Python Software Foundation (PSF)",
+      "type": "organization",
+      "url": "https://www.python.org/psf-landing/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人",
+        "教育科研"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "维护 Python 语言、CPython 与 PyPI 等核心公共基础设施。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-sfc",
+      "category": "organizations",
+      "zh": "软件自由管理委员会",
+      "en": "Software Freedom Conservancy",
+      "type": "organization",
+      "url": "https://sfconservancy.org/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人"
+      ],
+      "openness": "非营利组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "为自由与开源项目提供财务、法律与基础设施托管服务。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-spi",
+      "category": "organizations",
+      "zh": "Software in the Public Interest",
+      "en": "Software in the Public Interest (SPI)",
+      "type": "organization",
+      "url": "https://www.spi-inc.org/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人"
+      ],
+      "openness": "非营利组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "为 Debian 等自由软件项目提供法务与财务托管。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-owasp",
+      "category": "organizations",
+      "zh": "OWASP 基金会",
+      "en": "OWASP Foundation",
+      "type": "organization",
+      "url": "https://owasp.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "个人",
+        "服务商"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "开放 Web 应用安全社区，维护 OWASP Top 10 等公开安全知识。",
+      "related": [
+        "software-supply-chain"
+      ]
+    },
+    {
+      "id": "org-fsfe",
+      "category": "organizations",
+      "zh": "欧洲自由软件基金会",
+      "en": "Free Software Foundation Europe",
+      "type": "organization",
+      "url": "https://fsfe.org/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人",
+        "政府"
+      ],
+      "openness": "非营利组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "在欧洲推动自由软件政策、法律与公共采购倡导，并维护 REUSE 规范。",
+      "related": [
+        "free-software"
+      ]
+    },
+    {
+      "id": "org-osgeo",
+      "category": "organizations",
+      "zh": "开源地理空间基金会",
+      "en": "Open Source Geospatial Foundation (OSGeo)",
+      "type": "organization",
+      "url": "https://www.osgeo.org/about/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "教育科研",
+        "政府"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "支持开放地理空间数据与软件；已替换失效的旧 about 页面。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-oasis",
+      "category": "organizations",
+      "zh": "OASIS Open",
+      "en": "OASIS Open",
+      "type": "organization",
+      "url": "https://www.oasis-open.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "标准组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "推动开放标准与开放治理，托管 SPDX 等规范。",
+      "related": [
+        "spdx"
+      ]
+    },
+    {
+      "id": "org-open-bio",
+      "category": "organizations",
+      "zh": "开放生物信息基金会",
+      "en": "Open Bioinformatics Foundation",
+      "type": "organization",
+      "url": "https://www.open-bio.org/",
+      "extra_urls": [],
+      "audience": [
+        "教育科研",
+        "个人"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "支持生物信息学开放工具与社区协作。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-tdf",
+      "category": "organizations",
+      "zh": "The Document Foundation",
+      "en": "The Document Foundation",
+      "type": "organization",
+      "url": "https://www.documentfoundation.org/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "政府"
+      ],
+      "openness": "非营利基金会",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "维护 LibreOffice 自由办公软件套件。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "org-kde",
+      "category": "organizations",
+      "zh": "KDE e.V.",
+      "en": "KDE e.V.",
+      "type": "organization",
+      "url": "https://ev.kde.org/",
+      "extra_urls": [],
+      "audience": [
+        "基金会",
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "非营利组织",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "支持 KDE 社区与自由桌面软件的法律与财务主体。",
+      "related": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "lic-apache-2.0",
+      "category": "licenses",
+      "zh": "Apache License 2.0",
+      "en": "Apache-2.0",
+      "type": "license",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "extra_urls": [
+        {
+          "label": "条款解读",
+          "url": "https://choosealicense.com/licenses/apache-2.0/"
+        }
+      ],
+      "audience": [
+        "个人",
+        "企业",
+        "模型发布者"
+      ],
+      "openness": "OSI 认证许可",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "宽松型许可，含显式专利授权与专利报复条款，企业与模型权重采用率最高之一。",
+      "related": [
+        "open-source-license",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "lic-mit",
+      "category": "licenses",
+      "zh": "MIT License",
+      "en": "MIT",
+      "type": "license",
+      "url": "https://choosealicense.com/licenses/mit/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "模型发布者"
+      ],
+      "openness": "OSI 认证许可",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "极简宽松许可，仅要求保留版权与许可声明，无 copyleft 义务。",
+      "related": [
+        "open-source-license"
+      ]
+    },
+    {
+      "id": "lic-bsd-3",
+      "category": "licenses",
+      "zh": "BSD 3-Clause License",
+      "en": "BSD-3-Clause",
+      "type": "license",
+      "url": "https://choosealicense.com/licenses/bsd-3-clause/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业"
+      ],
+      "openness": "OSI 认证许可",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "宽松许可，额外禁止使用贡献者名称背书派生产品。",
+      "related": [
+        "open-source-license"
+      ]
+    },
+    {
+      "id": "lic-epl-2",
+      "category": "licenses",
+      "zh": "Eclipse Public License 2.0",
+      "en": "EPL-2.0",
+      "type": "license",
+      "url": "https://www.eclipse.org/legal/epl-2.0/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "OSI 认证许可（弱 copyleft）",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "文件级弱 copyleft，含专利授权，适合企业与基金会协作项目。",
+      "related": [
+        "open-source-license",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "lic-mpl-2",
+      "category": "licenses",
+      "zh": "Mozilla Public License 2.0",
+      "en": "MPL-2.0",
+      "type": "license",
+      "url": "https://www.mozilla.org/en-US/MPL/2.0/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业"
+      ],
+      "openness": "OSI 认证许可（弱 copyleft）",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "文件级弱 copyleft，允许与专有代码在同一产品中组合。",
+      "related": [
+        "open-source-license",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "lic-gpl-family",
+      "category": "licenses",
+      "zh": "GNU GPL 与 LGPL 许可族",
+      "en": "GPL-2.0 / GPL-3.0 / LGPL",
+      "type": "license",
+      "url": "https://www.gnu.org/licenses/",
+      "extra_urls": [
+        {
+          "label": "GNU 许可对照表",
+          "url": "https://www.gnu.org/licenses/license-list.html"
+        }
+      ],
+      "audience": [
+        "个人",
+        "企业",
+        "教育科研"
+      ],
+      "openness": "OSI 认证许可（强/弱 copyleft）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "强 copyleft 与库级弱 copyleft 系列；分发衍生作品时须履行相应开源义务。",
+      "related": [
+        "gpl",
+        "copyleft",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "lic-cc",
+      "category": "licenses",
+      "zh": "Creative Commons 许可族",
+      "en": "CC0 / CC BY / CC BY-SA 等",
+      "type": "license",
+      "url": "https://creativecommons.org/licenses/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研",
+        "媒体社区"
+      ],
+      "openness": "内容许可（部分不符合 OSD）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "适用于文档、数据、音视频与作品；CC BY-NC / ND 等限制条款不符合开源定义，不应用于软件开源。",
+      "related": [
+        "copyright",
+        "open-access",
+        "open-data"
+      ]
+    },
+    {
+      "id": "lic-osi-list",
+      "category": "licenses",
+      "zh": "OSI 认证许可证清单",
+      "en": "OSI Approved Licenses",
+      "type": "index",
+      "url": "https://opensource.org/licenses/",
+      "extra_urls": [
+        {
+          "label": "按类别",
+          "url": "https://opensource.org/licenses/category"
+        },
+        {
+          "label": "字母序",
+          "url": "https://opensource.org/licenses/alphabetical"
+        }
+      ],
+      "audience": [
+        "个人",
+        "企业",
+        "政府",
+        "模型发布者"
+      ],
+      "openness": "权威清单",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "判定「是否开源许可」的第一手来源，附 SPDX 标识符。",
+      "related": [
+        "osd",
+        "spdx-license-list",
+        "open-source-license"
+      ]
+    },
+    {
+      "id": "lic-choosealicense",
+      "category": "licenses",
+      "zh": "Choose a License",
+      "en": "Choose a License",
+      "type": "tool",
+      "url": "https://choosealicense.com/",
+      "extra_urls": [
+        {
+          "label": "条款附录",
+          "url": "https://choosealicense.com/appendix/"
+        }
+      ],
+      "audience": [
+        "个人",
+        "企业"
+      ],
+      "openness": "选型工具",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "GitHub 提供的许可证选择与条款对照工具，适合快速初筛。",
+      "related": [
+        "open-source-license"
+      ]
+    },
+    {
+      "id": "lic-spdx-list",
+      "category": "licenses",
+      "zh": "SPDX 许可证列表",
+      "en": "SPDX License List",
+      "type": "index",
+      "url": "https://spdx.dev/specifications/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商",
+        "AI 治理与合规团队"
+      ],
+      "openness": "标准清单",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "机器可读的许可证标识符与异常列表，是 SBOM 与自动化合规的基础。",
+      "related": [
+        "spdx",
+        "spdx-license-list",
+        "sbom"
+      ]
+    },
+    {
+      "id": "book-cathedral-bazaar",
+      "category": "books",
+      "zh": "大教堂与集市",
+      "en": "The Cathedral and the Bazaar",
+      "type": "book",
+      "url": "https://book.douban.com/subject/25881855/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "媒体社区"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Eric S. Raymond 著，卫剑钒译；开源协作模式与「 Linus 定律」的经典源头。",
+      "related": [
+        "open-source-community",
+        "open-source-project"
+      ]
+    },
+    {
+      "id": "book-working-in-public",
+      "category": "books",
+      "zh": "Working in Public",
+      "en": "Working in Public: The Making and Maintenance of Open Source Software",
+      "type": "book",
+      "url": "https://book.douban.com/subject/36199828/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "基金会"
+      ],
+      "openness": "商业出版（X-lab 译本）",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Nadia Eghbal 著，分析开源项目的维护结构、注意力经济与可持续性。",
+      "related": [
+        "maintainer",
+        "contribute.sustainability"
+      ]
+    },
+    {
+      "id": "book-art-of-community",
+      "category": "books",
+      "zh": "社区运营的艺术（第二版）",
+      "en": "The Art of Community",
+      "type": "book",
+      "url": "https://book.douban.com/subject/26976995/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "基金会",
+        "媒体社区"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Jono Bacon 著，系统梳理在线与开源社区的参与、治理与运营方法。",
+      "related": [
+        "community-governance",
+        "community-manager"
+      ]
+    },
+    {
+      "id": "book-people-powered",
+      "category": "books",
+      "zh": "用户共创",
+      "en": "People Powered",
+      "type": "book",
+      "url": "https://book.douban.com/subject/35531548/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "媒体社区"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Jono Bacon 著，聚焦以社区共创方式组织产品与协作。",
+      "related": [
+        "open-source-community",
+        "community-manager"
+      ]
+    },
+    {
+      "id": "book-how-oss-ate-software",
+      "category": "books",
+      "zh": "拥抱开源（第 2 版）",
+      "en": "How Open Source Ate Software",
+      "type": "book",
+      "url": "https://book.douban.com/subject/36110140/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "个人"
+      ],
+      "openness": "商业出版（X-lab 译本）",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Gordon Haff 著，回顾开源如何成为软件产业 default 模式及其商业逻辑。",
+      "related": [
+        "business.model",
+        "understand.commercialization"
+      ]
+    },
+    {
+      "id": "book-success-of-open-source",
+      "category": "books",
+      "zh": "开源的成功之路",
+      "en": "The Success of Open Source",
+      "type": "book",
+      "url": "https://book.douban.com/subject/2153786/",
+      "extra_urls": [],
+      "audience": [
+        "教育科研",
+        "企业"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Steven Weber 著，从政治经济学视角解释开源协作的兴起与制度条件。",
+      "related": [
+        "understand.history"
+      ]
+    },
+    {
+      "id": "book-hackers-and-painters",
+      "category": "books",
+      "zh": "黑客与画家",
+      "en": "Hackers and Painters",
+      "type": "book",
+      "url": "https://book.douban.com/subject/6021440/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Paul Graham 著，关于程序员思维方式与创造力的经典随笔集。",
+      "related": [
+        "culture.stories"
+      ]
+    },
+    {
+      "id": "book-hackers",
+      "category": "books",
+      "zh": "黑客：计算机革命的英雄",
+      "en": "Hackers: Heroes of the Computer Revolution",
+      "type": "book",
+      "url": "https://book.douban.com/subject/6860890/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Steven Levy 著，记录早期黑客文化与自由共享精神的源头。",
+      "related": [
+        "understand.culture",
+        "culture.stories"
+      ]
+    },
+    {
+      "id": "book-free-as-in-freedom",
+      "category": "books",
+      "zh": "若为自由故",
+      "en": "Free as in Freedom: Richard Stallman's Crusade for Free Software",
+      "type": "book",
+      "url": "https://book.douban.com/subject/26314527/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Sam Williams 著，Richard Stallman 传记，理解自由软件运动的关键背景。",
+      "related": [
+        "fsf",
+        "free-software"
+      ]
+    },
+    {
+      "id": "book-open-organization",
+      "category": "books",
+      "zh": "开放式组织",
+      "en": "The Open Organization",
+      "type": "book",
+      "url": "https://book.douban.com/subject/26894636/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Jim Whitehurst 著，探讨开放参与、透明治理在大型组织中的实践。",
+      "related": [
+        "understand.org-management"
+      ]
+    },
+    {
+      "id": "book-hacker-ethic",
+      "category": "books",
+      "zh": "黑客伦理与信息时代精神",
+      "en": "The Hacker Ethic and the Spirit of the Information Age",
+      "type": "book",
+      "url": "https://book.douban.com/subject/1071093/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Pekka Himanen 著，提出以热爱、自由与共享为核心的信息时代工作伦理。",
+      "related": [
+        "understand.culture"
+      ]
+    },
+    {
+      "id": "book-just-for-fun",
+      "category": "books",
+      "zh": "只是为了好玩",
+      "en": "Just for Fun: The Story of an Accidental Revolutionary",
+      "type": "book",
+      "url": "https://book.douban.com/subject/25930025/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Linus Torvalds 与 David Diamond 著，回顾 Linux 与 Git 诞生过程。",
+      "related": [
+        "bdfl",
+        "culture.stories"
+      ]
+    },
+    {
+      "id": "book-oss-mystery",
+      "category": "books",
+      "zh": "开源之迷",
+      "en": "开源之迷",
+      "type": "book",
+      "url": "https://book.douban.com/subject/35716759/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研",
+        "媒体社区"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "适兕著，中文语境下对开源历史、文化与商业的梳理。",
+      "related": [
+        "understand.culture"
+      ]
+    },
+    {
+      "id": "book-oss-culture-china",
+      "category": "books",
+      "zh": "开源文化在中国",
+      "en": "开源文化在中国",
+      "type": "book",
+      "url": "https://book.douban.com/subject/36022318/",
+      "extra_urls": [],
+      "audience": [
+        "教育科研",
+        "媒体社区",
+        "政府"
+      ],
+      "openness": "商业出版",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "范小青著，记录中国开源社区与开源文化的发展脉络。",
+      "related": [
+        "understand.culture"
+      ]
+    },
+    {
+      "id": "media-triumph-of-nerds",
+      "category": "media",
+      "zh": "书呆子的胜利：意外帝国的崛起",
+      "en": "Triumph of the Nerds: The Rise of Accidental Empires",
+      "type": "media",
+      "url": "https://movie.douban.com/subject/2993935/?from=subject-page",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "商业影视",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "1996 年纪录片，讲述个人计算机产业兴起与开放协作的早期历史。",
+      "related": [
+        "understand.history",
+        "culture.stories"
+      ]
+    },
+    {
+      "id": "media-the-code",
+      "category": "media",
+      "zh": "代码",
+      "en": "The Code",
+      "type": "media",
+      "url": "https://movie.douban.com/subject/1418357/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "商业影视",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2001 年纪录片，围绕开源与专有软件之争展开。",
+      "related": [
+        "understand.history"
+      ]
+    },
+    {
+      "id": "media-revolution-os",
+      "category": "media",
+      "zh": "操作系统革命",
+      "en": "Revolution OS",
+      "type": "media",
+      "url": "https://movie.douban.com/subject/1437389/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "商业影视",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "2001 年纪录片，聚焦 GNU、Linux 与自由软件运动的关键人物。",
+      "related": [
+        "free-software",
+        "gnu"
+      ]
+    },
+    {
+      "id": "culture-faces-of-open-source",
+      "category": "culture",
+      "zh": "Faces of Open Source",
+      "en": "Faces of Open Source",
+      "type": "culture",
+      "url": "https://www.facesofopensource.com/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区",
+        "基金会"
+      ],
+      "openness": "公开人物档案",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "以人物故事呈现开源社区的贡献者群像，适合科普与传播。",
+      "related": [
+        "open-source-community",
+        "culture.stories"
+      ]
+    },
+    {
+      "id": "culture-art-is-open-source",
+      "category": "culture",
+      "zh": "Art is Open Source",
+      "en": "Art is Open Source (AOS)",
+      "type": "culture",
+      "url": "https://www.artisopensource.net/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区"
+      ],
+      "openness": "开放艺术项目",
+      "activity": "dormant",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "将开源协作方法延伸至艺术与社会创新的跨学科项目。",
+      "related": [
+        "culture.art"
+      ]
+    },
+    {
+      "id": "culture-opensource-art",
+      "category": "culture",
+      "zh": "opensource-art",
+      "en": "opensource-art",
+      "type": "culture",
+      "url": "https://vsoch.github.io/opensource-art/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "媒体社区",
+        "教育科研"
+      ],
+      "openness": "开放索引",
+      "activity": "dormant",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "开源艺术与创意作品的社区整理列表。",
+      "related": [
+        "culture.art"
+      ]
+    },
+    {
+      "id": "culture-gotc-gallery",
+      "category": "culture",
+      "zh": "GOTC 开源长廊",
+      "en": "GOTC Open Source Gallery",
+      "type": "culture",
+      "url": "https://gitee.com/oschina/gotc-open-source-gallery/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研",
+        "媒体社区"
+      ],
+      "openness": "公开资料库",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "梳理开源起源、国内开源发展与国际开源趋势的中文图文资料。",
+      "related": [
+        "understand.history",
+        "understand.culture"
+      ]
+    },
+    {
+      "id": "ai-osaid-def",
+      "category": "open-ai",
+      "zh": "开源 AI 定义 1.0",
+      "en": "Open Source AI Definition 1.0 (OSAID)",
+      "type": "definition",
+      "url": "https://opensource.org/ai/open-source-ai-definition",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "权威定义",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "分层判定依据：须在 OSI 认可条款下提供数据信息、代码与模型参数，并保障四项自由。",
+      "related": [
+        "osaid",
+        "open-source-ai",
+        "data-information",
+        "open-ai.definition"
+      ]
+    },
+    {
+      "id": "ai-open-weights",
+      "category": "open-ai",
+      "zh": "OSI：开放权重辨析",
+      "en": "Open Weights: not quite what you've been told",
+      "type": "definition",
+      "url": "https://opensource.org/ai/open-weights",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "权威辨析",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "解释「开放权重 ≠ 开源 AI」，是评估模型开放程度时最常引用的官方辨析。",
+      "related": [
+        "open-weights",
+        "openwashing",
+        "open-ai.weights"
+      ]
+    },
+    {
+      "id": "ai-hf-models",
+      "category": "open-ai",
+      "zh": "Hugging Face 模型 Hub",
+      "en": "Hugging Face Models",
+      "type": "index",
+      "url": "https://huggingface.co/models",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "模型发布者"
+      ],
+      "openness": "开放模型索引",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "可按许可证筛选的开放模型目录；许可证标签不等于 OSAID 合规，须逐项核验数据信息。",
+      "related": [
+        "model",
+        "open-weights",
+        "open-ai.license"
+      ]
+    },
+    {
+      "id": "ai-hf-datasets",
+      "category": "open-ai",
+      "zh": "Hugging Face 数据集 Hub",
+      "en": "Hugging Face Datasets",
+      "type": "index",
+      "url": "https://huggingface.co/datasets",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "教育科研",
+        "模型发布者"
+      ],
+      "openness": "开放数据集索引",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "可按许可证与任务筛选的公开数据集目录，使用前须核验授权与来源合法性。",
+      "related": [
+        "dataset",
+        "open-data",
+        "open-ai.data-info"
+      ]
+    },
+    {
+      "id": "ai-olmo",
+      "category": "open-ai",
+      "zh": "OLMo 开放语言模型",
+      "en": "OLMo (Allen Institute for AI)",
+      "type": "model",
+      "url": "https://allenai.org/olmo",
+      "extra_urls": [
+        {
+          "label": "模型仓库",
+          "url": "https://huggingface.co/allenai/OLMo-2-0425-1B"
+        }
+      ],
+      "audience": [
+        "模型发布者",
+        "教育科研",
+        "企业"
+      ],
+      "openness": "Apache-2.0 + 公开训练数据信息",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "开放程度接近 OSAID 要求的代表系列：公开权重、训练代码与 Dolma 语料，可作对照样本（是否完全符合以逐版核验为准）。",
+      "related": [
+        "open-source-ai",
+        "data-information",
+        "open-ai.data-info"
+      ]
+    },
+    {
+      "id": "ai-mistral-7b",
+      "category": "open-ai",
+      "zh": "Mistral 7B",
+      "en": "Mistral 7B",
+      "type": "model",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-v0.1",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "模型发布者"
+      ],
+      "openness": "Apache-2.0（开放权重，非 OSAID）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "以 Apache-2.0 发布权重与推理代码的代表模型，但训练数据信息未完整公开，按 OSAID 属开放权重。",
+      "related": [
+        "open-weights",
+        "osaid",
+        "open-ai.weights"
+      ]
+    },
+    {
+      "id": "ai-bloom",
+      "category": "open-ai",
+      "zh": "BLOOM 多语言开放模型",
+      "en": "BigScience BLOOM",
+      "type": "model",
+      "url": "https://huggingface.co/bigscience/bloom",
+      "extra_urls": [
+        {
+          "label": "项目主页",
+          "url": "https://www.bigscience.com/bloom/"
+        }
+      ],
+      "audience": [
+        "教育科研",
+        "模型发布者"
+      ],
+      "openness": "BLOOM RAIL 1.0（含用途限制）",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "多语言开放科学模型，许可包含禁止有害用途等限制条款，不满足 OSD 四项自由，是「受限开放」典型样本。",
+      "related": [
+        "open-weights",
+        "open-source-license",
+        "open-ai.license"
+      ]
+    },
+    {
+      "id": "ai-dolma",
+      "category": "open-ai",
+      "zh": "Dolma 开放训练语料",
+      "en": "Dolma",
+      "type": "dataset",
+      "url": "https://huggingface.co/datasets/allenai/dolma",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "教育科研"
+      ],
+      "openness": "Apache-2.0（各来源许可需逐项核验）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "OLMo 使用的开放训练语料，附完整数据构成说明，是训练「数据信息」公开的参考样本。",
+      "related": [
+        "data-information",
+        "training-data",
+        "open-ai.data-info"
+      ]
+    },
+    {
+      "id": "ai-fineweb",
+      "category": "open-ai",
+      "zh": "FineWeb 开放网页语料",
+      "en": "FineWeb",
+      "type": "dataset",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "教育科研"
+      ],
+      "openness": "公开数据集（来源许可需核验）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "大规模开放网页文本语料，用于预训练研究与复现，使用前需评估来源与合规。",
+      "related": [
+        "training-data",
+        "dataset"
+      ]
+    },
+    {
+      "id": "ai-commoncrawl",
+      "category": "open-ai",
+      "zh": "Common Crawl 网页档案",
+      "en": "Common Crawl",
+      "type": "dataset",
+      "url": "https://commoncrawl.org/",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "教育科研",
+        "企业"
+      ],
+      "openness": "公开网页抓取档案",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "长期公开的网页语料基础设施，许多开放模型的训练数据来源。",
+      "related": [
+        "training-data",
+        "open-data"
+      ]
+    },
+    {
+      "id": "ai-model-card",
+      "category": "open-ai",
+      "zh": "模型卡规范与 Hub 文档",
+      "en": "Model Cards (Hugging Face Hub)",
+      "type": "metadata-spec",
+      "url": "https://huggingface.co/docs/hub/en/model-cards",
+      "extra_urls": [
+        {
+          "label": "中文文档",
+          "url": "https://huggingface.co/docs/hub/zh/model-cards"
+        },
+        {
+          "label": "模型卡论文",
+          "url": "https://arxiv.org/abs/1810.03993"
+        }
+      ],
+      "audience": [
+        "模型发布者",
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "公开规范",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "记录模型用途、局限、评估与训练数据的元数据规范；仅提供 Model Card 不等于 OSAID 合规。",
+      "related": [
+        "model-card",
+        "datasheets",
+        "open-ai.doc"
+      ]
+    },
+    {
+      "id": "ai-croissant",
+      "category": "open-ai",
+      "zh": "Croissant 数据集元数据格式",
+      "en": "Croissant",
+      "type": "metadata-spec",
+      "url": "https://github.com/mlcommons/croissant",
+      "extra_urls": [
+        {
+          "label": "MLCommons",
+          "url": "https://mlcommons.org/"
+        }
+      ],
+      "audience": [
+        "模型发布者",
+        "教育科研",
+        "企业"
+      ],
+      "openness": "开放标准",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "MLCommons 主导的机器学习数据集元数据标准，便于发现、引用与机器读取。",
+      "related": [
+        "croissant",
+        "dataset",
+        "open-ai.doc"
+      ]
+    },
+    {
+      "id": "ai-datasheets",
+      "category": "open-ai",
+      "zh": "数据集数据表论文",
+      "en": "Datasheets for Datasets",
+      "type": "metadata-spec",
+      "url": "https://arxiv.org/abs/1803.09010",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "教育科研",
+        "AI 治理与合规团队"
+      ],
+      "openness": "学术论文",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "提出为数据集配套「数据表」，记录动机、构成、采集与用途限制，是数据透明度的经典框架。",
+      "related": [
+        "datasheets",
+        "dataset"
+      ]
+    },
+    {
+      "id": "ai-open-llm-leaderboard",
+      "category": "open-ai",
+      "zh": "开放 LLM 评测榜单",
+      "en": "Open LLM Leaderboard",
+      "type": "index",
+      "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "模型发布者",
+        "企业"
+      ],
+      "openness": "公开评测",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "开放模型评测参考；注意榜单版本与评测集变更，不应作为开放程度判定依据。",
+      "related": [
+        "open-ai.eval",
+        "open-ai.weights"
+      ]
+    },
+    {
+      "id": "ailic-hf-model-lic",
+      "category": "ai-licenses",
+      "zh": "Hugging Face 模型许可说明",
+      "en": "Hub Licensing (Models)",
+      "type": "index",
+      "url": "https://huggingface.co/docs/hub/en/models-licenses",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "企业"
+      ],
+      "openness": "官方文档",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "说明如何在模型卡标注许可证（含 other 自定义许可），是核查模型授权的起点。",
+      "related": [
+        "open-weights",
+        "open-source-license",
+        "open-ai.license"
+      ]
+    },
+    {
+      "id": "ailic-hf-dataset-lic",
+      "category": "ai-licenses",
+      "zh": "Hugging Face 数据集许可说明",
+      "en": "Hub Licensing (Datasets)",
+      "type": "index",
+      "url": "https://huggingface.co/docs/hub/en/datasets-licenses",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "官方文档",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "说明数据集许可与模型许可相互独立，提醒「开源模型 ≠ 开源数据」。",
+      "related": [
+        "dataset",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "ailic-openrail",
+      "category": "ai-licenses",
+      "zh": "OpenRAIL 与负责任 AI 许可",
+      "en": "Open Responsible AI Licenses",
+      "type": "definition",
+      "url": "https://www.licenses.ai/",
+      "extra_urls": [
+        {
+          "label": "RAIL 初版论文",
+          "url": "https://arxiv.org/abs/2106.04566"
+        }
+      ],
+      "audience": [
+        "模型发布者",
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "含用途限制（不符合 OSD）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "在宽松许可上附加可接受用途条款的模型许可族，明确不属于 OSI 认证开源许可。",
+      "related": [
+        "open-source-license",
+        "openwashing",
+        "open-ai.license"
+      ]
+    },
+    {
+      "id": "ailic-llama",
+      "category": "ai-licenses",
+      "zh": "Llama 社区许可",
+      "en": "Llama Community License",
+      "type": "license",
+      "url": "https://www.llama.com/llama-license-agreement/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "模型发布者",
+        "AI 治理与合规团队"
+      ],
+      "openness": "含商业规模限制（不符合 OSD）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "review",
+      "summary": "附带月活用户与衍生模型命名等条件，是「开放权重但非开源」的典型条款对照。",
+      "related": [
+        "open-weights",
+        "open-source-license",
+        "osaid"
+      ]
+    },
+    {
+      "id": "ailic-apache-ai",
+      "category": "ai-licenses",
+      "zh": "Apache-2.0 用于模型权重与代码",
+      "en": "Apache License 2.0",
+      "type": "license",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "企业"
+      ],
+      "openness": "OSI 认证许可",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "可用于权重与代码授权，但无法单独解决训练数据信息的开放问题。",
+      "related": [
+        "open-source-license",
+        "osaid"
+      ]
+    },
+    {
+      "id": "ailic-cc-data",
+      "category": "ai-licenses",
+      "zh": "Creative Commons 用于数据与文档",
+      "en": "Creative Commons Licenses",
+      "type": "license",
+      "url": "https://creativecommons.org/licenses/",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "教育科研"
+      ],
+      "openness": "内容许可（部分不符合 OSD）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "常用于数据集与文档；NC / ND 条款会限制再利用，与开源定义不兼容。",
+      "related": [
+        "open-data",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "ailic-license-compat",
+      "category": "ai-licenses",
+      "zh": "许可证兼容性权威对照",
+      "en": "GNU License List / SPDX License List",
+      "type": "index",
+      "url": "https://www.gnu.org/licenses/license-list.html",
+      "extra_urls": [
+        {
+          "label": "SPDX 规范",
+          "url": "https://spdx.dev/specifications/"
+        }
+      ],
+      "audience": [
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "权威对照",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "判断组合模型、代码与数据时是否产生许可冲突的权威参考。",
+      "related": [
+        "license-compatibility",
+        "spdx-license-list"
+      ]
+    },
+    {
+      "id": "aigov-eu-ai-act",
+      "category": "ai-governance",
+      "zh": "欧盟人工智能法案",
+      "en": "EU AI Act (Regulation 2024/1689)",
+      "type": "framework",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "政府",
+        "模型发布者",
+        "AI 治理与合规团队"
+      ],
+      "openness": "监管法规",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "明确 GPAI 与开源 AI 系统的义务边界与豁免条件；高风险与禁止类场景不适用豁免。",
+      "related": [
+        "eu-ai-act",
+        "gpai",
+        "high-risk-ai",
+        "ai-governance.regulatory"
+      ]
+    },
+    {
+      "id": "aigov-nist-rmf",
+      "category": "ai-governance",
+      "zh": "NIST AI 风险管理框架 1.0",
+      "en": "NIST AI Risk Management Framework 1.0",
+      "type": "framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "政府",
+        "AI 治理与合规团队"
+      ],
+      "openness": "自愿性框架",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "以治理、映射、度量、管理四大功能组织 AI 风险管理，被 OSPO 广泛采用。",
+      "related": [
+        "ai-rmf",
+        "ai-governance.risk"
+      ]
+    },
+    {
+      "id": "aigov-nist-100-1",
+      "category": "ai-governance",
+      "zh": "NIST AI 100-1：可信 AI 属性",
+      "en": "Trustworthy AI (NIST AI 100-1)",
+      "type": "framework",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "政府",
+        "教育科研"
+      ],
+      "openness": "技术报告",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "定义有效、可靠、安全、可解释、隐私与公平等可信 AI 属性。",
+      "related": [
+        "ai-rmf",
+        "ai-governance.risk"
+      ]
+    },
+    {
+      "id": "aigov-nist-600-1",
+      "category": "ai-governance",
+      "zh": "NIST AI 600-1：生成式 AI 档案",
+      "en": "Generative AI Profile (NIST AI 600-1)",
+      "type": "framework",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "企业",
+        "AI 治理与合规团队"
+      ],
+      "openness": "技术报告",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "针对生成式 AI 的风险与缓解建议，适合模型发布方与下游集成方对照。",
+      "related": [
+        "generative-ai",
+        "ai-rmf",
+        "ai-governance.risk"
+      ]
+    },
+    {
+      "id": "aigov-cac-genai",
+      "category": "ai-governance",
+      "zh": "生成式人工智能服务管理暂行办法",
+      "en": "生成式人工智能服务管理暂行办法",
+      "type": "framework",
+      "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "政府",
+        "模型发布者",
+        "AI 治理与合规团队"
+      ],
+      "openness": "中国监管法规",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "中国面向生成式 AI 服务的基础性规范，涉及数据来源、内容安全与备案要求。",
+      "related": [
+        "generative-ai",
+        "training-data",
+        "ai-governance.regulatory"
+      ]
+    },
+    {
+      "id": "aigov-ospo-ggi",
+      "category": "ai-governance",
+      "zh": "OSPO 良好治理手册",
+      "en": "Good Governance Handbook (GGI)",
+      "type": "framework",
+      "url": "https://ospo-alliance.org/ggi/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "政府"
+      ],
+      "openness": "社区治理框架",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "OSPO Alliance 发布的 OSPO 建设蓝图，涵盖角色、流程与度量，并持续扩展至 AI 治理。",
+      "related": [
+        "ospo-ggi",
+        "ospo",
+        "ai-governance.ospo"
+      ]
+    },
+    {
+      "id": "aigov-ospo-alliance",
+      "category": "ai-governance",
+      "zh": "OSPO Alliance",
+      "en": "OSPO Alliance",
+      "type": "organization",
+      "url": "https://ospo-alliance.org/",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "政府"
+      ],
+      "openness": "行业联盟",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向 OSPO 的全球协作组织，提供 OnRamp、翻译与季度路线图。",
+      "related": [
+        "ospo",
+        "ospo-ggi",
+        "ai-governance.ospo"
+      ]
+    },
+    {
+      "id": "aigov-cisa-sbom",
+      "category": "ai-governance",
+      "zh": "CISA SBOM 资源中心",
+      "en": "Software Bill of Materials (SBOM)",
+      "type": "framework",
+      "url": "https://www.cisa.gov/sbom",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "政府",
+        "服务商",
+        "AI 治理与合规团队"
+      ],
+      "openness": "政府指南",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "软件物料清单的官方定义与实践指引，是 AI 系统组件透明化的基础。",
+      "related": [
+        "sbom",
+        "software-supply-chain",
+        "ai-governance.supply-chain"
+      ]
+    },
+    {
+      "id": "aigov-model-card-risk",
+      "category": "ai-governance",
+      "zh": "模型卡与透明度实践",
+      "en": "Model Cards for Model Reporting",
+      "type": "metadata-spec",
+      "url": "https://arxiv.org/abs/1908.07161",
+      "extra_urls": [],
+      "audience": [
+        "模型发布者",
+        "AI 治理与合规团队"
+      ],
+      "openness": "学术论文",
+      "activity": "stable",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "Mitchell 等提出的模型卡框架，为预期用途、评估与伦理风险提供披露结构。",
+      "related": [
+        "model-card",
+        "datasheets",
+        "open-ai.doc"
+      ]
+    },
+    {
+      "id": "tool-syft",
+      "category": "ospo-tools",
+      "zh": "Syft",
+      "en": "Syft (SBOM Generator)",
+      "type": "tool",
+      "url": "https://github.com/anchore/syft",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商",
+        "AI 治理与合规团队"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "从容器镜像与文件系统生成 SPDX / CycloneDX 格式 SBOM 的命令行工具。",
+      "related": [
+        "sbom",
+        "spdx",
+        "ai-governance.supply-chain"
+      ]
+    },
+    {
+      "id": "tool-grype",
+      "category": "ospo-tools",
+      "zh": "Grype",
+      "en": "Grype (Vulnerability Scanner)",
+      "type": "tool",
+      "url": "https://github.com/anchore/grype",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "面向容器与文件系统的漏洞扫描工具，常与 Syft 组合成供应链检查流水线。",
+      "related": [
+        "software-supply-chain",
+        "sbom"
+      ]
+    },
+    {
+      "id": "tool-ort",
+      "category": "ospo-tools",
+      "zh": "OSS Review Toolkit",
+      "en": "OSS Review Toolkit (ORT)",
+      "type": "tool",
+      "url": "https://github.com/oss-review-toolkit/ort",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商",
+        "AI 治理与合规团队"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "自动化依赖分析、许可证扫描与合规策略检查的 OSPO 工具链。",
+      "related": [
+        "open-source-compliance",
+        "license-compatibility"
+      ]
+    },
+    {
+      "id": "tool-scancode",
+      "category": "ospo-tools",
+      "zh": "ScanCode Toolkit",
+      "en": "ScanCode Toolkit",
+      "type": "tool",
+      "url": "https://github.com/nexB/scancode-toolkit",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "扫描源代码中的许可证、版权与引用信息，产出可审计的合规结果。",
+      "related": [
+        "open-source-compliance",
+        "copyright"
+      ]
+    },
+    {
+      "id": "tool-reuse",
+      "category": "ospo-tools",
+      "zh": "REUSE 规范与工具",
+      "en": "REUSE Specification",
+      "type": "tool",
+      "url": "https://reuse.software/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "基金会"
+      ],
+      "openness": "FSFE 开放规范与工具",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "通过标准化许可证与版权标注，让项目合规状态可被自动化校验。",
+      "related": [
+        "copyright",
+        "open-source-compliance"
+      ]
+    },
+    {
+      "id": "tool-scorecard",
+      "category": "ospo-tools",
+      "zh": "OpenSSF Scorecard",
+      "en": "OpenSSF Scorecard",
+      "type": "tool",
+      "url": "https://github.com/ossf/scorecard",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "为开源仓库自动评估安全健康度，支持安全评分与徽章。",
+      "related": [
+        "software-supply-chain",
+        "security.supply-chain"
+      ]
+    },
+    {
+      "id": "tool-allstar",
+      "category": "ospo-tools",
+      "zh": "Allstar",
+      "en": "Allstar",
+      "type": "tool",
+      "url": "https://github.com/ossf/allstar",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "基金会",
+        "服务商"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "以 GitHub App 形式持续检查仓库安全策略（分支保护、依赖更新等）。",
+      "related": [
+        "security.supply-chain"
+      ]
+    },
+    {
+      "id": "tool-guac",
+      "category": "ospo-tools",
+      "zh": "GUAC 供应链证据图",
+      "en": "Graphical Understanding of Artifacts and Composition (GUAC)",
+      "type": "tool",
+      "url": "https://github.com/guacsec/guac",
+      "extra_urls": [],
+      "audience": [
+        "企业",
+        "服务商",
+        "AI 治理与合规团队"
+      ],
+      "openness": "Apache-2.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "基于软件供应链证据图构建可查询的溯源与信任判断。",
+      "related": [
+        "software-supply-chain",
+        "sbom"
+      ]
+    },
+    {
+      "id": "tool-renovate",
+      "category": "ospo-tools",
+      "zh": "Renovate Bot",
+      "en": "Renovate",
+      "type": "tool",
+      "url": "https://github.com/renovatebot/renovate",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "服务商"
+      ],
+      "openness": "AGPL-3.0（可免费自托管）",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "自动化依赖更新机器人，降低依赖滞后带来的供应链风险。",
+      "related": [
+        "ci",
+        "software-supply-chain"
+      ]
+    },
+    {
+      "id": "tool-llmstxt",
+      "category": "ospo-tools",
+      "zh": "llms.txt 社区约定",
+      "en": "llms.txt",
+      "type": "framework",
+      "url": "https://llmstxt.org/",
+      "extra_urls": [],
+      "audience": [
+        "个人",
+        "企业",
+        "模型发布者"
+      ],
+      "openness": "社区约定",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "在站点或仓库根目录提供面向 LLM 与 Agent 的精简索引，是 OSKM 各仓库的 Agent 入口规范。",
+      "related": [
+        "llms-txt"
+      ]
+    },
+    {
+      "id": "tool-oskm-llms",
+      "category": "ospo-tools",
+      "zh": "OSKM Agent 入口汇总",
+      "en": "OSKM llms.txt",
+      "type": "index",
+      "url": "https://raw.githubusercontent.com/OpenSourceKM/oskm/main/llms.txt",
+      "extra_urls": [
+        {
+          "label": "术语表入口",
+          "url": "https://raw.githubusercontent.com/OpenSourceKM/glossary/main/llms.txt"
+        },
+        {
+          "label": "超级列表入口",
+          "url": "https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/llms.txt"
+        }
+      ],
+      "audience": [
+        "个人",
+        "企业",
+        "模型发布者"
+      ],
+      "openness": "CC BY-SA 4.0",
+      "activity": "active",
+      "verified": "2026-12-29",
+      "status": "verified",
+      "summary": "指向本体、术语表与精选列表的机器可读入口，供 Agent 检索与规范引用。",
+      "related": [
+        "llms-txt",
+        "oskm",
+        "participate.list"
+      ]
+    }
+  ]
+}
