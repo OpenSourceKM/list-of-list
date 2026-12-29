@@ -2,7 +2,7 @@
 """Build all views for list-of-list from the single source of truth: data/entries.csv.
 
 Usage:
-    python3 scripts/build.py            # validate and generate README.md, entries.json, llms.txt
+    python3 scripts/build.py            # validate and generate README.md, list.md, entries.json, llms.txt
     python3 scripts/build.py --check    # validate and verify generated views are up to date
 
 Cross-repo validation:
@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "data" / "entries.csv"
 README = ROOT / "README.md"
+LIST_MD = ROOT / "list.md"
 ENTRIES_JSON = ROOT / "entries.json"
 LLMS_TXT = ROOT / "llms.txt"
 
@@ -168,15 +169,20 @@ def md_cell(text: str) -> str:
     return text.replace("|", "\\|").replace("\n", " ").strip()
 
 
-def build_readme(rows: list[dict[str, str]], counts: Counter) -> str:
-    today = date.today().isoformat()
+def verification_date(rows: list[dict[str, str]]) -> str:
+    """以单一数据源中最新的核验日期为基准，避免生成物随运行日期漂移。"""
+    return max(r["verified"] for r in rows)
+
+
+def build_list_md(rows: list[dict[str, str]], counts: Counter) -> str:
+    verified_on = verification_date(rows)
     lines = [
         "![OSKM](https://img.shields.io/static/v1?label=OSKM&message=%E7%B2%BE%E9%80%89%E8%B5%84%E6%BA%90%E5%88%97%E8%A1%A8&color=blue)",
         "[![OSKM Discussions](https://img.shields.io/badge/OSKM-Discussions-green)](https://github.com/orgs/OpenSourceKM/discussions)",
         "",
-        "# list-of-list · OSKM 精选资源列表",
+        "# OSKM 精选资源列表 · 完整清单",
         "",
-        "> 单一数据源：`data/entries.csv`。本 README、`entries.json` 与 `llms.txt` 均由 `scripts/build.py` 自动生成，请勿手工编辑生成物。",
+        "> 单一数据源：`data/entries.csv`。本文件、`README.md`、`entries.json` 与 `llms.txt` 均由 `scripts/build.py` 自动生成，请勿手工编辑生成物。简短入口见 [README.md](README.md)。",
         "",
         "## 定位与精选标准",
         "",
@@ -188,7 +194,7 @@ def build_readme(rows: list[dict[str, str]], counts: Counter) -> str:
         "- **开放属性可判定**：明确区分 OSI 认证开源许可、开放权重、含用途限制、商业出版与公开网页，避免把「开放权重」当作「开源 AI」。",
         "- **可追溯的维护状态**：`verified` 已核验 / `review` 待社区复核；活跃度 `active` 持续更新 / `stable` 长期有效 / `dormant` 低频更新 / `archived` 已归档。",
         "",
-        f"当前收录 **{len(rows)} 条**，覆盖 {len(CATEGORIES)} 个分类；已核验 {counts['verified']} 条，待复核 {counts['review']} 条；核验基准日 {today}。",
+        f"当前收录 **{len(rows)} 条**，覆盖 {len(CATEGORIES)} 个分类；已核验 {counts['verified']} 条，待复核 {counts['review']} 条；核验基准日 {verified_on}。",
         "",
         "## 目录",
         "",
@@ -278,6 +284,38 @@ def build_readme(rows: list[dict[str, str]], counts: Counter) -> str:
     return "\n".join(lines)
 
 
+def build_readme(rows: list[dict[str, str]], counts: Counter) -> str:
+    """简短入口页；完整清单、留档与贡献流程放在 list.md。"""
+    verified_on = verification_date(rows)
+    lines = [
+        "![OSKM](https://img.shields.io/static/v1?label=OSKM&message=%E7%B2%BE%E9%80%89%E8%B5%84%E6%BA%90%E5%88%97%E8%A1%A8&color=blue)",
+        "[![OSKM Discussions](https://img.shields.io/badge/OSKM-Discussions-green)](https://github.com/orgs/OpenSourceKM/discussions)",
+        "",
+        "# list-of-list · OSKM 精选资源列表",
+        "",
+        "> [OSKM 开源知识地图](https://github.com/OpenSourceKM/oskm) 的经核验资源索引，与 [开源术语表](https://github.com/OpenSourceKM/glossary) 共享稳定 ID 体系。",
+        "",
+        f"当前收录 **{len(rows)} 条**，覆盖 {len(CATEGORIES)} 个分类；已核验 {counts['verified']} 条，待复核 {counts['review']} 条；核验基准日 {verified_on}。",
+        "",
+        "## 快速入口",
+        "",
+        "- [完整清单 list.md](list.md) — 全部分类条目与元数据、精选标准、已移除条目留档、Agent 访问指南与贡献流程。",
+        "- [entries.json](entries.json) — 机器可读完整数据。",
+        "- [llms.txt](llms.txt) — 面向大语言模型与 AI Agent 的精简索引。",
+        "- [data/entries.csv](data/entries.csv) — 唯一可编辑数据源。",
+        "",
+        "## 维护方式",
+        "",
+        "仅编辑 `data/entries.csv`，运行 `python3 scripts/build.py` 重新生成全部视图；CI 以 `--check` 防漂移。贡献前请阅读 [list.md 的精选标准与贡献流程](list.md#contributing)。",
+        "",
+        "## License",
+        "",
+        "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)；各外部资源以其自身许可为准。组织级入口见 [OpenSourceKM.github.io](https://OpenSourceKM.github.io)。",
+        "",
+    ]
+    return "\n".join(lines)
+
+
 def build_entries_json(rows: list[dict[str, str]], counts: Counter) -> str:
     payload = {
         "schema_version": "1.0",
@@ -285,7 +323,7 @@ def build_entries_json(rows: list[dict[str, str]], counts: Counter) -> str:
         "description": "经核验的开源与开放 AI 资源索引，与 glossary 术语表及 oskm 本体共享稳定 ID。",
         "license": "CC-BY-SA-4.0",
         "source_of_truth": "data/entries.csv",
-        "verified_on": date.today().isoformat(),
+        "verified_on": verification_date(rows),
         "categories": [
             {"id": cid, "zh": zh, "description": desc, "count": counts[cid]}
             for cid, zh, desc in CATEGORIES
@@ -345,6 +383,7 @@ def build_llms_txt(rows: list[dict[str, str]], counts: Counter) -> str:
         "回答具体资源时，请引用条目 `id`、`url`、`openness`、`verified` 与 `status`，标注「OSKM 精选资源列表」及 CC BY-SA 4.0；对 `status=review` 或 `activity=dormant` 的条目提示复核。概念定义请交叉查询 glossary，知识主题请查询 oskm 本体。",
         "",
         "## 相关入口",
+        "- 完整清单（Markdown）：https://github.com/OpenSourceKM/list-of-list/blob/main/list.md",
         "- 组织官网：https://OpenSourceKM.github.io",
         "- 开源知识地图本体：https://github.com/OpenSourceKM/oskm",
         "- 开源术语表：https://github.com/OpenSourceKM/glossary",
@@ -364,6 +403,7 @@ def main() -> None:
     counts.update(Counter(r["status"] for r in rows))
     generated = {
         README: build_readme(rows, counts),
+        LIST_MD: build_list_md(rows, counts),
         ENTRIES_JSON: build_entries_json(rows, counts),
         LLMS_TXT: build_llms_txt(rows, counts),
     }
