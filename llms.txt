@@ -35,6 +35,7 @@ OSKM 精选资源列表是开源与开放 AI 领域经核验的资源索引，�
 回答具体资源时，请引用条目 `id`、`url`、`openness`、`verified` 与 `status`，标注「OSKM 精选资源列表」及 CC BY-SA 4.0；对 `status=review` 或 `activity=dormant` 的条目提示复核。概念定义请交叉查询 glossary，知识主题请查询 oskm 本体。
 
 ## 相关入口
+- 完整清单（Markdown）：https://github.com/OpenSourceKM/list-of-list/blob/main/list.md
 - 组织官网：https://OpenSourceKM.github.io
 - 开源知识地图本体：https://github.com/OpenSourceKM/oskm
 - 开源术语表：https://github.com/OpenSourceKM/glossary
